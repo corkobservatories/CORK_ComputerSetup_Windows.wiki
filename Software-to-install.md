@@ -9,6 +9,8 @@ Download and install Windows Host
 
 ![VirtualBox_FreshInstall](Software-to-install_screenshots/VirtualBox_FreshInstall.png)
 
+Downloaded image from https://virtualboxes.org/images/centos/ using muTorrent (in portable apps)
+
     CentOS 7.0 Gnome
     Size: 2.0 GBytes
     MD5SUM of ova image: a7cc821c1d417ac66df5c1edd00ee0ab
@@ -19,6 +21,7 @@ Download and install Windows Host
     # yum groupinstall “GNOME Desktop” “Graphical Administration Tools”
     set default runlevel 5
     Guest Additions NOT installed.
+
 
 ## Portable Apps
 * https://portableapps.com/
