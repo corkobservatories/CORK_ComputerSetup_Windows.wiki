@@ -7,6 +7,8 @@ It is preferred to install [Chrome browser](https://www.google.com/chrome/) and 
 Download and install Windows Host
 * https://www.virtualbox.org/wiki/Downloads
 
+![VirtualBox_FreshInstall](Software-to-install_screenshots/VirtualBox_FreshInstall.png)
+
 
 ## Portable Apps
 * https://portableapps.com/
